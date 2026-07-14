@@ -1,0 +1,68 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Pizza de Albahaca",
+            "precio": 18000,
+            "fecha": "21/04/26",
+            "imagen": "img/albahaca.jpeg",
+            "descripcion": "Clásica pizza de muzzarella con agregados de albahaca"
+        },
+        {
+            "id": 2,
+            "nombre": "Pizza de Cuatro Quesos",
+            "precio": 20000,
+            "fecha": "21/04/26",
+            "imagen": "img/4quesos.jpg",
+            "descripcion": "Combinación perfecta y cremosa de cuatro quesos"
+        },
+        {
+            "id": 3,
+            "nombre": "Pizza Fugazzetta",
+            "precio": 19000,
+            "fecha": "21/04/26",
+            "imagen": "img/fugazzetta.jpeg",
+            "descripcion": "Pizza con cebolla caramelizada y sin salsa"
+        },
+        {
+            "id": 4,
+            "nombre": "Pizza de Jamón",
+            "precio": 18000,
+            "fecha": "21/04/26",
+            "imagen": "img/jamon-y-morron.jpeg",
+            "descripcion": "Clásica pizza con morron y jamón"
+        },
+        {
+            "id": 5,
+            "nombre": "Pizza de Muzarella",
+            "precio": 18000,
+            "fecha": "21/04/26",
+            "imagen": "img/muzzarella.jpg",
+            "descripcion": "La clásica pizza de muzzarella de siempre"
+        },
+        {
+            "id": 6,
+            "nombre": "Pizza Napolitana",
+            "precio": 20000,
+            "fecha": "21/04/26",
+            "imagen": "img/napolitana.jpeg",
+            "descripcion": "Una pizza suave y esponjosa"
+        },
+        {
+            "id": 7,
+            "nombre": "Pizza de Rúcula y Jamón",
+            "precio": 20000,
+            "fecha": "21/04/26",
+            "imagen": "img/rucula-y-jamoncrudo.jpeg",
+            "descripcion": "Pizza con gran sabor y textura"
+        },
+        {
+            "id": 8,
+            "nombre": "Pizza de Provolone",
+            "precio": 27000,
+            "fecha": "26/05/26",
+            "imagen": "img/provolone.jpg",
+            "descripcion": "Nueva pizza para que la disfruten todos"
+        }
+    ]
+}
